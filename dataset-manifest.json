@@ -1,0 +1,42 @@
+[
+  {
+    "size": "data_1M",
+    "file": "train_data.csv",
+    "sha256": "1d45cda6db9a1bfc97e08ec720e27a57a410334a6b1374c769161a1da9eb9260",
+    "bytes": 38384017,
+    "url": "https://data.mendeley.com/public-files/datasets/5xkxwbc6wr/files/953f9667-11c5-4bf3-abfd-bc5bae23c052/file_downloaded",
+    "folder": "robot40_1M",
+    "archive": "robot40_1M_train_data.zip",
+    "rows": 700000
+  },
+  {
+    "size": "data_1M",
+    "file": "test_data.csv",
+    "sha256": "5ed6070cf58dc01bbca40f58e41d15ff514cc33a5e1086b2cbfc20f40a3259c1",
+    "bytes": 10967462,
+    "url": "https://data.mendeley.com/public-files/datasets/5xkxwbc6wr/files/94376d25-91a3-4700-be88-b764a05ea39f/file_downloaded",
+    "folder": "robot40_1M",
+    "archive": "robot40_1M_test_data.zip",
+    "rows": 200000
+  },
+  {
+    "size": "data_1M",
+    "file": "val_data.csv",
+    "sha256": "f6f579aad4ad1fe1cc6cd58878b5b0daddca24750508c28480d8be4f711ae7c0",
+    "bytes": 5483222,
+    "url": "https://data.mendeley.com/public-files/datasets/5xkxwbc6wr/files/4c14ac31-dcba-4abc-87d1-423ddcf1913a/file_downloaded",
+    "folder": "robot40_1M",
+    "archive": "robot40_1M_val_data.zip",
+    "rows": 100000
+  },
+  {
+    "size": "data_2M",
+    "file": "test_data.csv",
+    "sha256": "a0a03a5dafe5f5df303b908258d04dafb0034680f6a8bb695bd7edd849ced2ba",
+    "bytes": 21933609,
+    "url": "https://data.mendeley.com/public-files/datasets/5xkxwbc6wr/files/6b701d28-565b-413d-a190-4342063d9227/file_downloaded",
+    "folder": "robot40_2M",
+    "archive": "robot40_2M_test_data.zip",
+    "rows": 400000
+  }
+]
